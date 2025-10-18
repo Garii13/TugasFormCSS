@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+    "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="id" lang="id">
+  <head>
+    <title>Reservation Hotel Room</title>
+    <link rel="stylesheet" type="text/css" href="styleReservasi.css" />
+  </head>
+  <body>
+    <h2>Reservation Hotel Room</h2>
+
+    <form action="#" method="post">
+      <fieldset>
+        <legend><strong>Personal Data</strong></legend>
+        <p>1. Name<br/>
+          <input type="text" name="name" />
+        </p>
+        <p>2. Gender<br/>
+          <input type="text" name="gender" />
+        </p>
+        <p>3. Email Address<br/>
+          <input type="text" name="email" />
+        </p>
+        <p>4. Telp Number<br/>
+          <input type="text" name="telp" />
+        </p>
+      </fieldset>
+
+      <fieldset>
+        <legend><strong>Reservation Room Form</strong></legend>
+        <p>1. Reservation Name<br/>
+          <input type="text" name="reservationName" />
+        </p>
+        <p>2. Booking date<br/>
+          <input type="date" name="bookingDate" />
+        </p>
+        <p>3. Room Type<br/>
+          <select name="roomType">
+            <option>Premium</option>
+            <option>Deluxe</option>
+            <option>Superior</option>
+          </select>
+        </p>
+        <p>4. Bed Type<br/>
+          <select name="bedType">
+            <option>Single bed</option>
+            <option>Double bed</option>
+            <option>King bed</option>
+          </select>
+        </p>
+        <p>5. Breakfast<br/>
+          <input type="radio" name="breakfast" value="with" /> With Breakfast
+          <input type="radio" name="breakfast" value="without" /> Without Breakfast
+        </p>
+      </fieldset>
+
+      <fieldset>
+        <legend><strong>Payment</strong></legend>
+        <p>1. Check in date<br/>
+          <input type="date" name="checkin" />
+        </p>
+        <p>2. Check out date<br/>
+          <input type="date" name="checkout" />
+        </p>
+        <p>3. Payment Method<br/>
+          <select name="payment">
+            <option>Cash</option>
+            <option>Credit Card</option>
+            <option>Debit Card</option>
+            <option>Transfer</option>
+            <option>Qris</option>
+          </select>
+        </p>
+      </fieldset>
+
+      <p>
+        <input type="submit" value="Submit" />
+      </p>
+    </form>
+  </body>
+</html>
